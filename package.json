@@ -1,0 +1,20 @@
+{
+  "name": "notes",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "engines": {
+    "node": ">=22.19.0"
+  },
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "preview": "node scripts/preview.mjs",
+    "dev": "npm run build && npm run preview"
+  },
+  "dependencies": {
+    "marked": "18.4.2"
+  },
+  "devDependencies": {
+    "wrangler": "4.176.1"
+  }
+}
