@@ -1,7 +1,7 @@
 ---
 title: 天天窝在宿舍太无聊了，我决定写点东西解闷
 date: 2026-12-22
-draft: true
+draft: flase
 tags:
   - 碎碎念
 ---
