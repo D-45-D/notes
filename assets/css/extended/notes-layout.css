@@ -1,0 +1,102 @@
+/* 文章页排版：正文靠左对齐站名，放大行距、段距与列表间距。 */
+.main:has(.post-single) {
+  max-width: none;
+  padding-left: max(var(--gap), calc((100vw - 1024px) / 2));
+  padding-right: var(--gap);
+}
+
+.post-single {
+  max-width: 680px;
+  margin-left: 0;
+  margin-right: auto;
+  padding-inline: 0;
+}
+
+.post-single .post-header {
+  margin: 30px auto 40px;
+}
+
+.post-single .post-title {
+  font-size: clamp(1.9rem, 3.2vw, 2.5rem);
+  line-height: 1.4;
+  letter-spacing: 0.01em;
+  text-wrap: balance;
+}
+
+.post-single .post-meta {
+  margin-top: 12px;
+}
+
+.post-single .post-content {
+  margin: 0 0 40px;
+  font-size: 1.125rem;
+  line-height: 1.95;
+  letter-spacing: 0.01em;
+}
+
+.post-single .post-content > p {
+  margin-bottom: 1.7em;
+}
+
+.post-single .post-content > p:last-child {
+  margin-bottom: 0;
+}
+
+.post-single .post-content > ul,
+.post-single .post-content > ol {
+  margin-bottom: 1.8em;
+  padding-inline-start: 1.55em;
+}
+
+.post-single .post-content > ul > li,
+.post-single .post-content > ol > li {
+  margin-top: 1.05em;
+}
+
+.post-single .post-content > ul > li > p,
+.post-single .post-content > ol > li > p {
+  margin-bottom: 0;
+}
+
+.post-single .post-content h2 {
+  margin: 2.4em 0 0.9em;
+  line-height: 1.45;
+}
+
+.post-single .post-content h3 {
+  margin: 2em 0 0.75em;
+  line-height: 1.5;
+}
+
+.post-single .post-content blockquote {
+  margin: 1.8em 0;
+  padding-inline-start: 1.2em;
+}
+
+.post-single .post-content hr {
+  margin: 3.2em 0;
+}
+
+.post-single .post-footer {
+  margin-top: 32px;
+}
+
+@media (max-width: 768px) {
+  .post-single .post-header {
+    margin-top: 26px;
+    margin-bottom: 34px;
+  }
+
+  .post-single .post-title {
+    font-size: clamp(1.75rem, 8vw, 2.1rem);
+  }
+
+  .post-single .post-content {
+    line-height: 1.9;
+  }
+
+  .post-single .post-content > ul > li,
+  .post-single .post-content > ol > li {
+    margin-top: 0.9em;
+  }
+}
