@@ -1,0 +1,22 @@
+{{- $archive := site.GetPage "/archives" -}}
+{{- $latest := first 5 (where site.RegularPages.ByDate.Reverse "Section" "posts") -}}
+<aside class="article-sidebar" aria-label="文章侧栏">
+  <nav class="sidebar-section" aria-labelledby="sidebar-nav-title">
+    <h2 class="sidebar-title" id="sidebar-nav-title">导航</h2>
+    <ul class="sidebar-links">
+      <li><a href="{{ site.Home.RelPermalink }}">首页</a></li>
+      <li><a href="{{ $archive.RelPermalink }}">归档</a></li>
+      <li><a href="#top">回到顶部</a></li>
+    </ul>
+  </nav>
+  {{- with $latest }}
+  <section class="sidebar-section" aria-labelledby="sidebar-posts-title">
+    <h2 class="sidebar-title" id="sidebar-posts-title">最新文章</h2>
+    <ul class="sidebar-posts">
+      {{- range . }}
+      <li><a href="{{ .RelPermalink }}">{{ .Title }}</a></li>
+      {{- end }}
+    </ul>
+  </section>
+  {{- end }}
+</aside>
