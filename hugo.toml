@@ -1,0 +1,32 @@
+baseURL = "https://notes.shiosky.workers.dev/"
+title = "notes"
+theme = "PaperMod"
+
+locale = "zh-CN"
+defaultContentLanguage = "zh"
+hasCJKLanguage = true
+timeZone = "Asia/Shanghai"
+
+[pagination]
+pagerSize = 20
+
+[params]
+defaultTheme = "auto"
+DateFormat = "2006-01-02"
+mainSections = ["posts"]
+disableSpecial1stPost = true
+hideSummary = true
+hideFooter = true
+hideAuthor = true
+ShowReadingTime = false
+ShowWordCount = false
+ShowShareButtons = false
+ShowPostNavLinks = false
+ShowBreadCrumbs = false
+ShowCodeCopyButtons = false
+ShowRssButtonInSectionTermList = false
+ShowFullTextOnHover = false
+ShowToc = false
+ShowTags = false
+ShowCategories = false
+disableAnchoredHeadings = true

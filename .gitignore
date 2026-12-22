@@ -1,5 +1,7 @@
 node_modules/
-dist/
+public/
+resources/_gen/
+.hugo_build.lock
 .wrangler/
 .dev.vars
 .env

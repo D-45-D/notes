@@ -2,17 +2,12 @@
   "name": "notes",
   "private": true,
   "version": "1.0.0",
-  "type": "module",
   "engines": {
     "node": ">=22.19.0"
   },
   "scripts": {
-    "build": "node scripts/build.mjs",
-    "preview": "node scripts/preview.mjs",
-    "dev": "npm run build && npm run preview"
-  },
-  "dependencies": {
-    "marked": "18.4.2"
+    "build": "git submodule update --init --recursive && hugo --gc --minify",
+    "dev": "git submodule update --init --recursive && hugo server --bind 127.0.0.1 --port 8788"
   },
   "devDependencies": {
     "wrangler": "4.176.1"
