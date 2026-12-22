@@ -6,7 +6,7 @@
     "node": ">=22.19.0"
   },
   "scripts": {
-    "build": "git submodule update --init --recursive && hugo --gc --minify",
+    "build": "git submodule update --init --recursive && hugo --gc --minify --cleanDestinationDir",
     "dev": "git submodule update --init --recursive && hugo server --bind 127.0.0.1 --port 8788"
   },
   "devDependencies": {
